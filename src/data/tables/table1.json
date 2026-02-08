@@ -1,0 +1,26 @@
+{
+    "name": "经典台面",
+    "description": "默认弹珠台布局",
+    "canvas": {
+        "width": 480,
+        "height": 750
+    },
+    "spawnPos": { "x": 420, "y": 50 },
+    "flippers": [
+        { "x": 0, "y": 680, "length": 200, "side": 1, "label": "左挡板" },
+        { "x": 480, "y": 680, "length": 200, "side": -1, "label": "右挡板" }
+    ],
+    "bumpers": [
+        { "x": 120, "y": 200, "radius": 30, "color": "#38bdf8", "points": 150 },
+        { "x": 360, "y": 200, "radius": 30, "color": "#38bdf8", "points": 150 },
+        { "x": 240, "y": 120, "radius": 35, "color": "#f43f5e", "points": 150 },
+        { "x": 120, "y": 400, "radius": 25, "color": "#fbbf24", "points": 150 },
+        { "x": 360, "y": 400, "radius": 25, "color": "#fbbf24", "points": 150 },
+        { "x": 240, "y": 520, "radius": 40, "color": "#f43f5e", "points": 150 }
+    ],
+    "walls": [
+        { "p1": { "x": 0, "y": 750 }, "p2": { "x": 0, "y": 0 }, "label": "左墙" },
+        { "p1": { "x": 0, "y": 0 }, "p2": { "x": 480, "y": 0 }, "label": "顶墙" },
+        { "p1": { "x": 480, "y": 0 }, "p2": { "x": 480, "y": 750 }, "label": "右墙" }
+    ]
+}
